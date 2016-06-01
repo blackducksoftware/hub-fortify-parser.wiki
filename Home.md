@@ -15,6 +15,7 @@ This is a maven project, dependencies need Fortify jars that can be found in the
 
 * Download the jar from the Github Releases or build from the steps above.
 * Edit the applicationContext.xml file located in ..\tomcatForSSC\webapps\ssc\WEB-INF\internal and add the following XML entry:
+> <context:component-scan base-package="com.blackducksoftware"/>
 (Add this right after the com.fortify entry)
 * Copy the bds-fortify-integration-x.jar into the ..\WEB-INF\lib folder.
 * Copy the univocity-parsers-x.jar into the same ..\WEB-INF\lib folder.
