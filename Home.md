@@ -20,7 +20,7 @@ This is a maven project, dependencies need Fortify jars that can be found in the
 
 (Add this right after the `<context:component-scan base-package="com.fortify.manager">`)
 * Copy the bds-fortify-integration-x.jar into the ..\WEB-INF\lib folder.
-* Copy the univocity-parsers-x.jar into the same ..\WEB-INF\lib folder.
+* Copy the univocity-parsers-x.jar into the same ..\WEB-INF\lib folder.  (If you need to download instead of building, find it here:  http://www.univocity.com/pages/parsers-download)
 * Restart Fortify SSC.
 
 # Using the plugin
