@@ -1,5 +1,5 @@
 # Hub Fortify integration
-This simple parser allows for Fortify SSC 4.40 to parse Black Duck Hub security.csv files. The parsing allows for automating generation of Fortify SSC Issues. This is a proof-of-concept implementation leveraging some internal Fortify plugin architecture. Certain manual steps must be done as a one time setup and additional manual steps per process.
+This simple parser allows for Fortify SSC 4.40/16.X to parse Black Duck Hub security.csv files. The parsing allows for automating generation of Fortify SSC Issues. This is a proof-of-concept implementation leveraging some internal Fortify plugin architecture. Certain manual steps must be done as a one time setup and additional manual steps per process.
 
 # Build and Deployment
 ## Building
