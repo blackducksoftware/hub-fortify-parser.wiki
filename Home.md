@@ -28,7 +28,7 @@ The final block should look like this:
 `<context:component-scan base-package="com.blackducksoftware"/>`
 
 * Copy the bds-fortify-integration-x.jar into the ..\WEB-INF\lib folder.
-* Copy the univocity-parsers-x.jar into the same ..\WEB-INF\lib folder.  (If you need to download instead of building, find it here:  http://www.univocity.com/pages/parsers-download)
+* Copy the univocity-parsers-x.jar into the same ..\WEB-INF\lib folder.  (If you need to download instead of building, find it here:  http://www.univocity.com/pages/parsers-download).Prefer version 1.3.2
 * Restart Fortify SSC.
 
 # Using the plugin
