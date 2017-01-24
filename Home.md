@@ -40,5 +40,5 @@ The final block should look like this:
 * Select the scan tab and you will find your scanned issues.
 
 ## Known Issues
-
-Fortify does not allow for the uploading of CSV. Workaround: Rename file to .log
+* Hub 3.4 introduced an extra column in the Security CSV report named "Security Risk".  This column needs to be removed before importing into Fortify SSC.
+* Fortify does not allow for the uploading of CSV. Workaround: Rename file to .log
