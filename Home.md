@@ -5,7 +5,7 @@ This simple parser allows for Fortify SSC 17.X to parse Black Duck Hub security 
 
 ## Deploying
 
-* Download the jar from the Github Releases: https://github.com/blackducksoftware/hub-fortify/releases 
+* Download the jar from the Github Releases: https://github.com/blackducksoftware/hub-fortify-parser/releases 
 * Copy the blackduck-plugin-x.jar file to $USER_HOME \.fortify\plugin-framework\plugins.
 
 ## Using the plugin
